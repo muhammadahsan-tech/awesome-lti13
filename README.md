@@ -132,6 +132,7 @@ LTI Advantage is LTI 1.3 Core plus three optional extension services. Understand
 
 - [IMS LTI Reference Implementation](https://lti-ri.imsglobal.org/) — Simulate both a platform launch and a tool response. The gold standard for testing.
 - [lti13-multilms-tool](https://github.com/muhammadahsan-tech/lti13-multilms-tool) — A simulated LTI 1.3 Tool Provider with OIDC launch, JWT validation, Deep Linking, and Grading Services. Works with Canvas, Moodle, and Blackboard. *(Maintained by this repo's author.)*
+- - [lti13-jwt-debugger](https://github.com/muhammadahsan-tech/lti13-jwt-debugger) — Free browser-based tool to decode, inspect, and validate LTI 1.3 JWTs instantly. No backend, no login, 100% client-side. **[Live tool →](https://muhammadahsan-tech.github.io/lti13-jwt-debugger)** *(Maintained by this repo's author.)*
 - [ltijs DevKit](https://oat-sa.github.io/doc-lti1p3/) — PHP-based development kit that acts as both LTI 1.3 platform and tool for local testing.
 - [Microsoft Learn LTI App](https://github.com/microsoft/Learn-LTI) — Open source LTI 1.3 tool connecting Microsoft Learn content to any LMS.
 
@@ -144,7 +145,7 @@ LTI Advantage is LTI 1.3 Core plus three optional extension services. Understand
 - [LTI Bootcamp (IMS Global)](https://github.com/IMSGlobal/ltibootcamp) — Official hands-on learning materials from IMS Global.
 - [ltijs Documentation](https://cvmcosta.me/ltijs) — Comprehensive docs for the most popular Node.js LTI library, including platform setup, AGS, and Deep Linking examples.
 - [PyLTI1p3 Walkthrough](https://github.com/dmitry-viskov/pylti1p3) — Django and Flask examples with AGS and NRPS working end-to-end.
-
+- [LTI 1.3 JWT Debugger](https://muhammadahsan-tech.github.io/lti13-jwt-debugger) — Paste any LTI 1.3 id_token and get decoded claims, plain-English explanations, and 20+ spec validation checks instantly in the browser.
 ---
 
 ## Security & JWT Resources
